@@ -46,8 +46,3 @@ The project produces structured results such as:
 
 ## 💡 Learning Outcomes
 This project demonstrates how SQL can be used to design relational databases, maintain data consistency, retrieve connected information, and analyze order-related data.
-
-## 👨‍💻 Author
-**Raj Dabhade**
-
-*Built as a practical project to explore database design and real-world e-commerce data management using MySQL.*
