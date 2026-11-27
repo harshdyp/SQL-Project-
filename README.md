@@ -43,6 +43,3 @@ The project produces structured results such as:
 - Order-wise item information
 - Payment and shipping records
 - Sales summaries and analytical reports
-
-## 💡 Learning Outcomes
-This project demonstrates how SQL can be used to design relational databases, maintain data consistency, retrieve connected information, and analyze order-related data.
